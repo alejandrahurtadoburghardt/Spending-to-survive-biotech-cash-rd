@@ -11,6 +11,11 @@ The analysis uses annual 10-K filings from SEC data to answer three questions:
 2. How do companies manage their research funding over time?
 3. How do different cash categories compare?
 
+## Live demo
+**[spending-to-survive.vercel.app](https://spending-to-survive.vercel.app/)**
+
+An interactive website built from our notebook and SQL results. It lets you explore the findings without technical knowledge, and includes the two Tableau dashboards (Market Overview and Flagship Benchmark) and an R&D runway simulator.
+
 ## Data
 | Data | Source |
 |---|---|
